@@ -1,0 +1,4 @@
+project_id = "rostncwkgtbrtokgltih"
+
+[functions.weather-forecast]
+verify_jwt = false
